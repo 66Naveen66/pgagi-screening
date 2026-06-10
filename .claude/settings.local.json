@@ -18,7 +18,9 @@
       "Bash(curl -s --retry 6 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/health)",
       "WebSearch",
       "Bash(backend/.venv/bin/python -m pip install --quiet pytest pytest-asyncio)",
-      "Bash(PYTHONPATH=backend backend/.venv/bin/python -m pytest backend/tests -p no:cacheprovider)"
+      "Bash(PYTHONPATH=backend backend/.venv/bin/python -m pytest backend/tests -p no:cacheprovider)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
