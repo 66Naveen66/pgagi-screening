@@ -1,0 +1,17 @@
+# Build-context excludes (repo root = backend build context).
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/.next/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+.git/
+docs/
+*.db
+backend/.env
+frontend/.env.local
+# vector_store + corpus are mounted as volumes, not copied into the image:
+vector_store/
+backend/data/corpus/

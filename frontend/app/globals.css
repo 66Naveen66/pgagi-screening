@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #07070b;
+  --foreground: #e8e8f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Premium ambient background: layered radial glows */
+.app-bg {
+  background:
+    radial-gradient(55rem 55rem at 75% -15%, rgba(99, 102, 241, 0.20), transparent 60%),
+    radial-gradient(45rem 45rem at 5% 115%, rgba(168, 85, 247, 0.16), transparent 55%),
+    var(--background);
+}
+
+/* Glassmorphism surface */
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.gradient-text {
+  background: linear-gradient(92deg, #a78bfa, #818cf8 45%, #22d3ee);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.caret { animation: blink 1s step-end infinite; }

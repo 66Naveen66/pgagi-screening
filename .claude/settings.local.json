@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -)",
+      "Read(//opt/homebrew/opt/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(command -v pyenv)",
+      "Bash(pyenv versions *)",
+      "Bash(backend/.venv/bin/python -m pip install --quiet pymupdf pdfplumber aiosqlite)",
+      "Bash(backend/.venv/bin/python -c \"import fitz, pdfplumber, aiosqlite; print\\('resume+test deps OK \\(pymupdf', fitz.__doc__.split\\(chr\\(10\\)\\)[0] if fitz.__doc__ else 'ok', '\\)'\\)\")",
+      "Bash(backend/.venv/bin/python -)",
+      "Bash(npm --version)",
+      "Bash(echo \"npm: $\\(npm --version 2>/dev/null || echo MISSING\\)\")",
+      "Bash(command -v npx)",
+      "Bash(echo \"npx: $\\(command -v npx || echo MISSING\\)\")",
+      "Bash(npm run *)",
+      "Bash(curl -s --retry 6 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/health)",
+      "WebSearch",
+      "Bash(backend/.venv/bin/python -m pip install --quiet pytest pytest-asyncio)",
+      "Bash(PYTHONPATH=backend backend/.venv/bin/python -m pytest backend/tests -p no:cacheprovider)"
+    ]
+  }
+}
