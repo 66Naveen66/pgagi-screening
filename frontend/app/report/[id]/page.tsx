@@ -89,8 +89,8 @@ export default function ReportPage() {
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         <Card className="sm:col-span-1 flex flex-col items-center justify-center text-center">
           <span className="text-xs uppercase tracking-wide text-zinc-500">Overall score</span>
-          <div className="mt-1 text-5xl font-bold gradient-text">{Number(score).toFixed(0)}</div>
-          <span className="text-zinc-500">/ 100</span>
+          <div className="mt-1 text-5xl font-bold gradient-text">{Number(score).toFixed(1)}</div>
+          <span className="text-zinc-500">/ 10</span>
         </Card>
         <Card className="sm:col-span-2 flex flex-col justify-center">
           <span className="text-xs uppercase tracking-wide text-zinc-500">Hiring recommendation</span>
