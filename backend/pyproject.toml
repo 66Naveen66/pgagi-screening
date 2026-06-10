@@ -20,6 +20,7 @@ dependencies = [
     # --- RAG: document processing ---
     "pymupdf>=1.24",                 # fast PDF text extraction
     "pdfplumber>=0.11",              # layout/table-aware fallback
+    "langchain-text-splitters>=0.2", # RecursiveCharacterTextSplitter (lightweight, no full LangChain)
     # --- RAG: embeddings + vector store ---
     "sentence-transformers>=3.0",    # all-MiniLM-L6-v2 (local embeddings)
     "chromadb>=0.5",                 # vector store with metadata filtering
