@@ -52,6 +52,8 @@ class Settings(BaseSettings):
     GEMINI_MODEL: str = "gemini-2.5-flash"
     # Comma-separated models tried (in order) if the primary is overloaded (503/429).
     GEMINI_FALLBACK_MODELS: str = "gemini-2.0-flash"
+    OLLAMA_MODEL: str = "mistral"  # or: "neural-chat", "llama2", etc.
+    OLLAMA_BASE_URL: str = "http://localhost:11434"
     LLM_TEMPERATURE: float = 0.4
     LLM_MAX_OUTPUT_TOKENS: int = 2048
 

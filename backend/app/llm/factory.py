@@ -26,6 +26,13 @@ def get_llm_provider() -> LLMProvider:
             model=settings.GEMINI_MODEL,
             fallback_models=settings.gemini_fallback_models,
         )
+    if provider == "ollama":
+        from app.llm.ollama import OllamaProvider
+
+        return OllamaProvider(
+            base_url=settings.OLLAMA_BASE_URL,
+            model=settings.OLLAMA_MODEL,
+        )
 
     logger.warning("Unsupported LLM_PROVIDER '%s'; using unconfigured stub.", provider)
     return UnconfiguredProvider(provider)
