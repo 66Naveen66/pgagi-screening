@@ -56,7 +56,8 @@ flowchart TB
         RET["Retriever (top-k cosine)"] --> VDB
     end
     subgraph INFRA["🗄️ Infrastructure"]
-        PG[("PostgreSQL")] · LLM{{"Gemini (LLMProvider iface)"}}
+        PG[("PostgreSQL")]
+        LLM["Gemini / Ollama / Fake - LLMProvider interface"]
     end
     CLIENT -->|REST| MW --> R --> S
     S --> RET
