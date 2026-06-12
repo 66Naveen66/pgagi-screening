@@ -1,7 +1,7 @@
 [project]
-name = "pgagi-screening-backend"
+name = "rag-interview-platform-backend"
 version = "0.1.0"
-description = "AI-powered role-based candidate screening platform — backend (FastAPI + RAG)"
+description = "AI-powered RAG-grounded interview screening platform — backend (FastAPI + RAG)"
 requires-python = ">=3.11"
 dependencies = [
     # --- Web / API ---

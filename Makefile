@@ -1,4 +1,4 @@
-# PGAGI — common dev tasks.  Usage: `make <target>`
+# RAG Interview Platform — common dev tasks.  Usage: `make <target>`
 PY := backend/.venv/bin/python
 PDF ?= /Users/naveenadharsh/PGAGI/2019BurkovTheHundred-pageMachineLearning.pdf
 

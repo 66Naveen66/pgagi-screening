@@ -1,5 +1,5 @@
 # Backend image. NOTE: build context is the REPO ROOT (so it can include scripts/).
-#   docker build -f backend/Dockerfile -t pgagi-backend .
+#   docker build -f backend/Dockerfile -t rag-interview-backend .
 FROM python:3.11-slim
 
 ENV PYTHONUNBUFFERED=1 \

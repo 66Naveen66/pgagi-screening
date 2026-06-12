@@ -8,13 +8,13 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: pgagi
-      POSTGRES_PASSWORD: pgagi
-      POSTGRES_DB: pgagi
+      POSTGRES_USER: raginterview
+      POSTGRES_PASSWORD: raginterview
+      POSTGRES_DB: raginterview
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U pgagi"]
+      test: ["CMD-SHELL", "pg_isready -U raginterview"]
       interval: 5s
       timeout: 3s
       retries: 12
@@ -25,12 +25,13 @@ services:
       dockerfile: backend/Dockerfile
     environment:
       ENV: dev   # dev → schema auto-created + roles seeded on startup (prod uses Alembic)
-      DATABASE_URL: postgresql+asyncpg://pgagi:pgagi@postgres:5432/pgagi
+      DATABASE_URL: postgresql+asyncpg://raginterview:raginterview@postgres:5432/raginterview
       CHROMA_PERSIST_DIR: /data/vector_store
       CORS_ORIGINS: http://localhost:3000
       LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      DEFAULT_MAX_QUESTIONS: ${DEFAULT_MAX_QUESTIONS:-4}
     volumes:
       - ./vector_store:/data/vector_store
       - ./backend/data/corpus:/app/data/corpus

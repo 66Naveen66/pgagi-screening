@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 PGAGI — AI-Powered Candidate Screening Platform
+# 🧠 RAG Interview Platform — AI-Powered Candidate Screening
 
 **A RAG-grounded, role-based technical interviewer.** Upload a résumé, pick a role, and an AI conducts an adaptive interview where every question is grounded in a curated knowledge base (an ML textbook) via real vector retrieval — then produces a structured evaluation report.
 
@@ -134,7 +134,7 @@ sequenceDiagram
 ## 📂 Project structure
 
 ```
-PGAGI/
+rag-interview-platform/
 ├── backend/
 │   ├── app/
 │   │   ├── api/            # routers + dependency injection

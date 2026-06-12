@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     )
 
     # --- Application ---
-    APP_NAME: str = "PGAGI Screening API"
+    APP_NAME: str = "RAG Interview Platform API"
     ENV: Literal["dev", "test", "prod"] = "dev"
     DEBUG: bool = True
     API_V1_PREFIX: str = "/api/v1"
@@ -37,7 +37,7 @@ class Settings(BaseSettings):
     CORS_ORIGINS: str = "http://localhost:3000"
 
     # --- Database ---
-    DATABASE_URL: str = "postgresql+asyncpg://pgagi:pgagi@localhost:5432/pgagi"
+    DATABASE_URL: str = "postgresql+asyncpg://raginterview:raginterview@localhost:5432/raginterview"
 
     # --- RAG / vector store ---
     CHROMA_PERSIST_DIR: str = "./vector_store"

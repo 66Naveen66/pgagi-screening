@@ -20,7 +20,11 @@
       "Bash(backend/.venv/bin/python -m pip install --quiet pytest pytest-asyncio)",
       "Bash(PYTHONPATH=backend backend/.venv/bin/python -m pytest backend/tests -p no:cacheprovider)",
       "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(curl -s http://localhost:8000/api/v1/interviews/1859ac7e-3d09-4bff-aeb3-135461aff3da/questions)",
+      "Bash(python3 -m json.tool)",
+      "Bash(git -C /Users/naveenadharsh/PGAGI diff --stat)",
+      "Bash(gh auth *)"
     ]
   }
 }
